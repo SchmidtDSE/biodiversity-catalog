@@ -2,13 +2,19 @@
   "type": "Catalog",
   "id": "biodiversity-stac",
   "title": "Biodiversity STAC API",
-  "description": "Searchable spatiotemporal metadata for commonly used biodiversity data",
+  "description": "**Retired.** Replaced by the [STAC catalog maintained in SchmidtDSE/geo-workflows](https://browser.portolan-sdi.org/#/external/s3-west.nrp-nautilus.io/public-data/stac/catalog.json). Many data links in this old catalog no longer work.",
   "stac_version": "1.0.0",
   "conformsTo": [
     "https://api.stacspec.org/v1.0.0/collections",
     "https://api.stacspec.org/v1.0.0/core"
   ],
   "links": [
+    {
+      "rel": "successor-version",
+      "type": "application/json",
+      "title": "Current STAC catalog (SchmidtDSE/geo-workflows)",
+      "href": "https://s3-west.nrp-nautilus.io/public-data/stac/catalog.json"
+    },
     {
       "rel": "self",
       "title": "DSE Biodiversity Catalog",
